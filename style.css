@@ -15,3 +15,10 @@ button:hover{border-color:white;}
 #ac{background-color:rgb(255, 255, 255); color:black; font-size:23px;}
 #pow{background-color:rgb(205, 33, 185); color:white; font-size:23px;}
 #perc{background-color:orange; color:white; font-size:25px;}
+
+@media(max-width:400px){
+    #result{font-size:60px;}
+    #expression{font-size:50px;}
+    #ac, #pow, #perc, #back{font-size:40px;}
+    #n1, #n2, #n3, #n4, #n5, #n6, #n6, #n7, #n8, #n9, #zero{font-size:50px;}
+}
